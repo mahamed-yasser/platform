@@ -7,7 +7,7 @@ Tests: `node --no-warnings test.js` (18 checks) and the admin checks with `ADMIN
 
 Implemented and tested: scrypt password hashing, HttpOnly + SameSite=Strict session cookies (token stored hashed), server-side roles (students cannot approve posts, read admin routes or delete others' posts), no default admin (created only from environment variables), input validation, parameterised SQL, rate limiting on login/register/posting, same-origin and JSON-only checks against CSRF, security headers, logout invalidates the session.
 
-NOT done (this is a prototype, not production): the website front-end is not wired to this API yet; HTTPS/`Secure` cookies (needs TLS in front); persistent production database, backups, email verification, password reset, 2FA, audit logging; rate limiting is in memory; no external security review or penetration test.
+NOT done (this is a prototype, not production): some front-end features still stay browser-only (see below); HTTPS/`Secure` cookies (needs TLS in front); persistent production database, backups, email verification, password reset, 2FA, audit logging; rate limiting is in memory; no external security review or penetration test.
 
 ## Server mode (front-end wired to the API)
 
