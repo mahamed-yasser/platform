@@ -1,0 +1,14 @@
+{
+  "name": "e-sentry-academy",
+  "version": "0.1.0",
+  "private": true,
+  "description": "E-Sentry Academy education platform demo and local server prototype. Not for real student data.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node --no-warnings server/server.js",
+    "test": "node --no-warnings server/test.js && node --no-warnings server/exam-test.js",
+    "test:admin": "node --no-warnings server/admin-test.js"
+  }
+}

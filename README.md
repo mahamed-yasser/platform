@@ -1,5 +1,7 @@
 # 🎓 E-Sentry Academy
 
+[![tests](https://github.com/mahamed-yasser/platform/actions/workflows/tests.yml/badge.svg)](https://github.com/mahamed-yasser/platform/actions/workflows/tests.yml)
+
 ![Four screens of the demo: dashboard, courses, quizzes, forum](docs/screenshot.jpg)
 
 _Screenshot of the forum in server mode (local run)._
@@ -159,7 +161,15 @@ Edit `manifest.json` for PWA settings:
 
 ## 🧪 Testing
 
-The server prototype has its own test scripts in `server/` (see `server/README.md` for how to run them). The static pages have no automated tests.
+From the repository root (Node 22+):
+
+```bash
+npm test            # server tests (18 checks) + exam API tests (9 checks)
+npm run test:admin  # admin checks (5); needs ADMIN_EMAIL and ADMIN_PASSWORD set
+npm start           # run the local server prototype
+```
+
+CI runs `npm test` on every push and pull request. The static pages have no automated browser tests in CI. This remains a demo/prototype: do not use it with real student data.
 
 ---
 
